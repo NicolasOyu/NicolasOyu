@@ -12,8 +12,8 @@ Sigo una ruta de aprendizaje propia, construida a partir del análisis de oferta
 
 | Fase | Enfoque | Estado |
 | --- | --- | --- |
-| 0 | Preparación: Git, GitHub, PostgreSQL, Docker | 🟡 En curso |
-| 1 | Analista de Datos / BI: SQL, Python, modelado, Power BI | ⚪ Próxima |
+| 0 | Preparación: Git, GitHub, PostgreSQL, Docker | ✅ Completada |
+| 1 | Analista de Datos / BI: SQL, Python, modelado, Power BI | 🟡 En curso |
 | 2 | Analytics Engineer: dbt, calidad de datos, Airflow | ⚪ Pendiente |
 | 3 | Data Engineer: AWS, Spark, Docker, CI/CD | ⚪ Pendiente |
 
